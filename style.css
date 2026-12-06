@@ -1,0 +1,24 @@
+*{box-sizing:border-box;-webkit-user-select:none;user-select:none;touch-action:none}
+body{margin:0;overflow:hidden;background:#000;font-family:Arial,sans-serif;color:#fff}
+#c{position:fixed;inset:0}
+#mm{position:fixed;left:12px;top:12px;width:130px;height:130px;border-radius:50%;border:3px solid #fff;background:#000;pointer-events:none}
+#bars{position:fixed;left:14px;top:148px;width:126px;pointer-events:none}
+#bars div{height:8px;margin-bottom:3px;background:#0009;border:1px solid #000}
+#bars i{display:block;height:100%}#hpb{background:#4c4;width:100%}#arb{background:#48f;width:0}
+#zone{position:fixed;left:14px;top:180px;font:900 15px 'Arial Black',Impact,sans-serif;text-transform:uppercase;text-shadow:0 0 4px #000;pointer-events:none}
+#hud{position:fixed;right:12px;top:8px;text-align:right;pointer-events:none;text-shadow:0 0 4px #000,0 2px 2px #000}
+#money{font:900 34px 'Arial Black',Impact,sans-serif;color:#7fd36b}
+#stars{font-size:28px;letter-spacing:3px}#info{font-size:14px;font-weight:bold}
+#sub{position:fixed;left:50%;bottom:11vh;transform:translateX(-50%);text-align:center;font:bold 16px Arial;text-shadow:0 0 4px #000;pointer-events:none;width:70%}
+#big{position:fixed;left:0;right:0;top:32%;text-align:center;font:900 11vw 'Arial Black',Impact,sans-serif;opacity:0;transition:opacity .5s;pointer-events:none;text-shadow:0 4px 14px #000}
+.wasted{color:#c00}.pass{color:#f5c542;font-size:6vw!important}
+#toast{position:fixed;top:14%;left:50%;transform:translateX(-50%);background:#000b;padding:8px 16px;border-radius:6px;opacity:0;transition:.3s;pointer-events:none;font-weight:bold;white-space:nowrap}
+#menu{display:none;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,420px);max-height:80vh;overflow:auto;background:#111;border:2px solid #7fd36b;border-radius:10px;padding:14px;touch-action:pan-y}
+#menu h3{margin:0 0 10px;color:#7fd36b}
+#menu button{display:block;width:100%;margin:5px 0;padding:11px;font-size:15px;background:#262626;color:#fff;border:1px solid #555;border-radius:6px;text-align:left}
+#menu button.x{background:#611;text-align:center}
+#joy{position:fixed;left:20px;bottom:20px;width:130px;height:130px;border-radius:50%;background:#fff3;border:2px solid #fff6}
+#knob{position:absolute;left:45px;top:45px;width:40px;height:40px;border-radius:50%;background:#fffa}
+#btns{position:fixed;right:12px;bottom:14px;display:grid;grid-template-columns:repeat(2,58px);gap:8px}
+#btns button{height:58px;border-radius:50%;border:2px solid #fff8;background:#0007;color:#fff;font-size:22px}
+#help{position:fixed;left:165px;bottom:5px;font-size:11px;opacity:.7;pointer-events:none}
